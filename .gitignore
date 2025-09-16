@@ -1,1 +1,13 @@
+# DMF / Mod build artifacts
+*.zip
+*.pak
+*.log
 
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
